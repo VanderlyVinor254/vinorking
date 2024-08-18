@@ -47,13 +47,16 @@ If you find Vx5 bug helpful, consider giving it a star 🌟 to show your appreci
 <a href='https://account.solarhosting.cc/register?ref=PC534VTG' target="_blank"><img alt='DEPLOY' src='https://img.shields.io/badge/-DEPLOY-blue?style=for-the-badge&logo=bot.hosting.net&logoColor=white'/></a>
 
 
-
+https://ibb.co/wh7zjyx
+🇰🇪🇰🇪🇰🇪🇰🇪🇰🇪🇰🇪🇰🇪🇰🇪🇰🇪🇰🇪🇰🇪🇰🇪🇰🇪🇰🇪🇰🇪🇰🇪🇰🇪🇰🇪
+🇰🇪🇰🇪🇰🇪🇰🇪🇰🇪🇰🇪🇰🇪🇰🇪🇰🇪🇰🇪🇰🇪🇰🇪🇰🇪🇰🇪🇰🇪🇰🇪🇰🇪       
        [𝐃𝐄𝐕𝐄𝐋𝐎𝐏𝐄𝐑]
 [CREATED BY LORD VINOR KING](https://github.com/VanderlyVinor254)   
 
     `THE GREATEST OF ALL TIMES`
-✨🚬VཽIཽNཽOཽRཽKཽIཽNཽGཽ♰ණ
-
+🇰🇪🇰🇪🇰🇪🇰🇪🇰🇪🇰🇪🇰🇪🇰🇪🇰🇪🇰🇪🇰🇪🇰🇪🇰🇪🇰🇪🇰🇪🇰🇪🇰🇪🇰🇪🇰🇪
+     ✨🚬VཽIཽNཽOཽRཽKཽIཽNཽGཽ♰ණ
+🇰🇪🇰🇪🇰🇪🇰🇪🇰🇪🇰🇪🇰🇪🇰🇪🇰🇪🇰🇪🇰🇪🇰🇪🇰🇪🇰🇪🇰🇪🇰🇪🇰🇪🇰🇪🇰🇪
        [𝐓𝐇𝐀𝐍𝐊𝐒 𝐓𝐎]
 [THANKS TO BRYANT TECH](https://github.com/Elsa2090)
 
