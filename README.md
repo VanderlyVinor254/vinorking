@@ -63,6 +63,7 @@ If you find Vx5 bug helpful, consider giving it a star 🌟 to show your appreci
 (https://chat.whatsapp.com/BTdHyRCo2ROByHJk5SoE1T)
 
 
-        [FOLLOW CHANNEL] .(https://whatsapp.com/channel/0029VaeDVzyF6smxnTiplY0N) 
+        [FOLLOW CHANNEL] 
+        (https://whatsapp.com/channel/0029VaeDVzyF6smxnTiplY0N) 
 
 
