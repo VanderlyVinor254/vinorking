@@ -50,15 +50,19 @@ If you find Vx5 bug helpful, consider giving it a star 🌟 to show your appreci
 
        [𝐃𝐄𝐕𝐄𝐋𝐎𝐏𝐄𝐑]
 [CREATED BY LORD VINOR KING](https://github.com/VanderlyVinor254)   
-`THE GREATEST OF ALL TIMES`
+
+    `THE GREATEST OF ALL TIMES`
 ✨🚬VཽIཽNཽOཽRཽKཽIཽNཽGཽ♰ණ
 
        [𝐓𝐇𝐀𝐍𝐊𝐒 𝐓𝐎]
 [THANKS TO BRYANT TECH](https://github.com/Elsa2090)
 
 
+
     [JOIN WHATSAPP GROUP]
 (https://chat.whatsapp.com/BTdHyRCo2ROByHJk5SoE1T)
-[FOLLOW CHANNEL] (https://whatsapp.com/channel/0029VaeDVzyF6smxnTiplY0N)
+
+
+        [FOLLOW CHANNEL] .(https://whatsapp.com/channel/0029VaeDVzyF6smxnTiplY0N) 
 
 
