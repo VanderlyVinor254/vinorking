@@ -1,2 +1,3 @@
-# vinorking
-A bugbot 
+# VINOR KING
+copyright 
+MADE BY VINOR KING
