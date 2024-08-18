@@ -56,7 +56,8 @@ If you find Vx5 bug helpful, consider giving it a star 🌟 to show your appreci
 [THANKS TO BRYANT TECH](https://github.com/Elsa2090)
 
 
-
+    [FOLLOW MY CHANNEL]
+(https://chat.whatsapp.com/BTdHyRCo2ROByHJk5SoE1T)
 
 
 
