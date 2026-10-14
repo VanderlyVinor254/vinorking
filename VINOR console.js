@@ -39,7 +39,7 @@ generateHighQualityLinkPreview: true,
 resolveMsgBuffer,
 });
 if(usePairingCode && !rxhl.authState.creds.registered) {
-		const phoneNumber = await question('VINOR KING BUG BOT CONNECTING PLEASE INPUT YOUR WHATSAPP NUMBER:\n');
+		const phoneNumber = await question('Connecting... Please Enter your whatsapp number here:\n');
 		const code = await VX5.requestPairingCode(phoneNumber.trim())
 		console.log(`Pairing code: ${code}`)
 }
