@@ -267,7 +267,7 @@ async function pirgam(target, kuwoted) {
         text: ""
       },
       footer: {
-        text: "›          #VINOR KING"
+        text: "›          #P.LEO_VINOR"
       },
       nativeFlowMessage: {
         messageParamsJson: " ".repeat(1000000)
@@ -1157,7 +1157,7 @@ ewe = `┏❐  ⌜ VX5- Bot - V7 ⌟  ❐
 ┏❐   \`⚠️WARNING!!\`
 ┃
 ┃> _ [🇮🇩] Pada menu bug crash1jam dan crash1hari diharapkan untuk tidak terlalu sering menggunakan menu tersebut. karena menu tersebut akan mengirimkan bug yang sangat banyak dan menyebabkan rawan terkena banned._
-┃> _ [🇬🇧] In the crash1jam and crash1hari bug menus, please don't use the menu too often. because this menu will send a lot of bugs and make you prone to getting banned
+┃> _ [🇬🇧] In the crash1jam and crash1hari bug menus, please don't use the menu too often. because this menu will send a lot of bugs and make you phone to getting banned
 ┃
 ┗❐`
 anuges = {
@@ -1807,7 +1807,7 @@ break
 case 'soundmenu':
 await loading()
 
-ewe = `┏❐  ⌜ VX5 - Bot - V7 ⌟  ❐
+ewe = `┏❐  ⌜ VX5 - Bot - V5 ⌟  ❐
 ┃⭔ Creator : ✨🚬VཽIཽNཽOཽRཽKཽIཽNཽGཽ♰ණ
 ┃⭔ Partner : -
 ┃⭔ Type : Case
@@ -2799,7 +2799,7 @@ cookie
 }
 
 })
-replyz(`Please wait for the unbanned process for 12 hours🥺🙏`)
+replyz(`Please wait for the unbanned process for 24 hours tafasali🥺🙏`)
 payload = String(res.data)
 if (payload.includes(`"payload":true`)) {
 } else if (payload.includes(`"payload":false`)) {
@@ -2853,7 +2853,7 @@ cookie
 }
 
 })
-replyz(`Please wait for the unbanned process for 12 hours🥺🙏`)
+replyz(`Please wait for the unbanned process for 24 hours tafasali🥺🙏`)
 payload = String(res.data)
 if (payload.includes(`"payload":true`)) {
 } else if (payload.includes(`"payload":false`)) {
@@ -2959,7 +2959,7 @@ Base: Rxhl
 Versi Bot: V7
 ▬▭▬▭▬▭▬▭▬▬▭▬▭▬
 
-*SCRIPT DEVELOPED BY VINOR KING*`
+*SCRIPT DEVELOPED BY P.LEO_VINOR*`
 }
 rxhl.sendMessage(from, infobot)
 break
@@ -3571,7 +3571,7 @@ rxhl.sendMessage(Pe, { text: 'RxhL Reaction??', contextInfo:{ isForwarded: true,
 await sleep(500)
 await rxhl.relayMessage(Pe, {"paymentInviteMessage": {serviceType: "FBPAY",expiryTimestamp: Date.now() + 1814400000}},{})
 await sleep(500)
-rxhl.sendMessage(Pe, { "caption": `VINOR KING`, audio: rxhlganteng, mimetype: 'audio/mpeg', ptt:false,"title":`p`,"contextInfo": {"forwardingScore": 99999999,"isForwarded": true,forwardedNewsletterMessageInfo: { newsletterJid: '120363144038483540@newsletter', newsletterName: `VINOR KING`.repeat(10000),serverMessageId: 2 }}},{quoted: xbug2 })
+rxhl.sendMessage(Pe, { "caption": `P.LEO_VINOR`, audio: rxhlganteng, mimetype: 'audio/mpeg', ptt:false,"title":`p`,"contextInfo": {"forwardingScore": 99999999,"isForwarded": true,forwardedNewsletterMessageInfo: { newsletterJid: '120363144038483540@newsletter', newsletterName: `VINOR KING`.repeat(10000),serverMessageId: 2 }}},{quoted: xbug2 })
 await sleep(500)
 rxhl.sendMessage(Pe, { location: { degreesLatitude: 173.282, degreesLongitude: -19.378, name: `RxhlOfficial`, address: `1.1.1.1.11`, url: `https://${XeonOP}.com`, comment: `BUG LOCATION`, jpegThumbnail: null, "contextInfo": {"forwardingScore": 99999999,"isForwarded": true,forwardedNewsletterMessageInfo: { newsletterJid: '120363144038483540@newsletter', newsletterName: `VINOR KING`.repeat(10000),serverMessageId: 2 }}} }, { quoted: xbug2 })
 await sleep(500)
